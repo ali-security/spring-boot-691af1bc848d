@@ -24,6 +24,7 @@ import java.nio.file.Paths;
 import java.util.Random;
 import java.util.stream.IntStream;
 
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.TestTemplate;
 import org.junit.jupiter.api.condition.OS;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -45,6 +46,7 @@ import static org.assertj.core.api.Assertions.assertThat;
  * @author Scott Frederick
  * @author Rafael Ceccone
  */
+@Disabled("Sealed fork CI: pulls builder image projects.registry.vmware.com/springboot/spring-boot-cnb-builder:0.0.1, a registry VMware has retired (404 Not Found)")
 @ExtendWith(MavenBuildExtension.class)
 @DisabledIfDockerUnavailable
 @DisabledOnOs(os = { OS.LINUX, OS.MAC }, architecture = "aarch64",
